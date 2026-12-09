@@ -29,3 +29,9 @@ We implemented 8 data quality checks. Example checks include:
 - `review_score` must be between 1 and 5.
 - `customer_id` must be unique.
 *(All 8 checks passed successfully).*
+
+## Day 2 Updates
+- Created Semantic Model with DAX measures (GMV, AOV, Total Orders, Revenue per Seller).
+- Built a 3-page Power BI report (Executive Summary, Diagnostics, Drilldown).
+- Statistical Analysis: Late deliveries drop review scores from 4.29 to 2.57 (p-value = 0.0).
+- Set up Row-Level Security (RLS) for the state of São Paulo (SP).
